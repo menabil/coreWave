@@ -2,6 +2,7 @@ import { CgMenuRightAlt } from "react-icons/cg";
 import Container from "../common/Container";
 import Flex from "../common/Flex";
 import { useState } from "react";
+import logo from "../../assets/logo.png";
 
 const Header = () => {
   const [show, setShow] = useState(false);
@@ -13,7 +14,7 @@ const Header = () => {
     <div className="bg-[#eefff9]">
       <Container className={"py-6.5 relative"}>
         <Flex className="justify-between">
-          <img src="/src/assets/logo.png" alt="aaa" />
+          <img src={logo} alt="CoreWave logo" />
           <div className="lg:block hidden">
             <ul className="flex gap-x-[45px] items-center">
               <li className="cursor-pointer hover:text-[#06C279] duration-300 font-medium ">

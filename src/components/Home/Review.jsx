@@ -2,7 +2,7 @@ import React from "react";
 import Container from "../common/Container";
 import Flex from "../common/Flex";
 import Images from "../common/Images";
-import rOne from "/src/assets/rOne.png";
+import rOne from "../../assets/rOne.png";
 import { FaStar } from "react-icons/fa";
 
 const Review = () => {

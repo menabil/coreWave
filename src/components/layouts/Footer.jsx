@@ -1,7 +1,7 @@
 import Container from "../common/Container";
 import Flex from "../common/Flex";
 import Images from "../common/Images";
-import fLogo from "/src/assets/flogo.png";
+import fLogo from "../../assets/flogo.png";
 import { FaFacebookF } from "react-icons/fa6";
 import { FaTwitter } from "react-icons/fa";
 import { FaLinkedinIn } from "react-icons/fa6";

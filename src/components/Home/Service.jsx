@@ -1,5 +1,9 @@
 import Container from "../common/Container";
 import Flex from "../common/Flex";
+import aOne from "../../assets/aOne.png";
+import aTwo from "../../assets/aTwo.png";
+import aThr from "../../assets/aThr.png";
+import aFor from "../../assets/aFor.png";
 
 const Service = () => {
   return (
@@ -10,7 +14,7 @@ const Service = () => {
         >
           <div className="flex flex-wrap lg:gap-10 gap-5 justify-center">
             <div className="lg:pt-12 lg:pb-[60px] lg:px-12 px-7 pt-7 pb-10 rounded-[10px] bg-white shadow-newMade">
-              <img src="/src/assets/aOne.png" alt="" />
+              <img src={aOne} alt="" />
               <h6 className="text-xl font-semibold py-3.5">Web Development</h6>
               <p className="lg:text-base text-sm text-[#7B7B7B] leading-[26px] w-[217px] ">
                 Web development is the art of creating engaging and visually
@@ -18,7 +22,7 @@ const Service = () => {
               </p>
             </div>
             <div className="lg:pt-12 lg:pb-[60px] lg:px-12 px-7 pt-7 pb-10 rounded-[10px] bg-[#06C279]/50 shadow-newMade">
-              <img src="/src/assets/aTwo.png" alt="" />
+              <img src={aTwo} alt="" />
               <h6 className="text-xl font-semibold text-white py-3.5">
                 Web Development
               </h6>
@@ -28,7 +32,7 @@ const Service = () => {
               </p>
             </div>
             <div className="lg:pt-12 lg:pb-[60px] lg:px-12 px-7 pt-7 pb-10 rounded-[10px] bg-white shadow-newMade">
-              <img src="/src/assets/aThr.png" alt="" />
+              <img src={aThr} alt="" />
               <h6 className="text-xl font-semibold py-3.5">Web Development</h6>
               <p className="lg:text-base text-sm text-[#7B7B7B] leading-[26px] w-[217px] ">
                 Web development is the art of creating engaging and visually
@@ -36,7 +40,7 @@ const Service = () => {
               </p>
             </div>
             <div className="lg:pt-12 lg:pb-[60px] lg:px-12 px-7 pt-7 pb-10 rounded-[10px] bg-white  shadow-newMade">
-              <img src="/src/assets/aFor.png" alt="" />
+              <img src={aFor} alt="" />
               <h6 className="text-xl font-semibold py-3.5">Web Development</h6>
               <p className="lg:text-base text-sm text-[#7B7B7B] leading-[26px] w-[217px]">
                 Web development is the art of creating engaging and visually

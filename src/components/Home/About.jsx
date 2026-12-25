@@ -1,5 +1,6 @@
 import Container from "../common/Container";
 import Flex from "../common/Flex";
+import aboutImg from "../../assets/about.png";
 
 const About = () => {
   return (
@@ -21,7 +22,7 @@ const About = () => {
               Learn More
             </button>
           </div>
-          <img src="/src/assets/about.png" alt="" />
+          <img src={aboutImg} alt="" />
         </Flex>
       </Container>
     </div>

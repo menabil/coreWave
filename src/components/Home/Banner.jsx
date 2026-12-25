@@ -1,6 +1,7 @@
 import Container from "../common/Container";
 import Flex from "../common/Flex";
 import { FaPlay } from "react-icons/fa";
+import banner from "../../assets/banner.png";
 
 const Banner = () => {
   return (
@@ -28,7 +29,7 @@ const Banner = () => {
                 </button>
               </Flex>
             </div>
-            <img src="/src/assets/banner.png" alt="www" className="lg:mr-20" />
+            <img src={banner} alt="CoreWave banner" className="lg:mr-20" />
           </Flex>
         </Container>
       </div>

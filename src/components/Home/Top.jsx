@@ -1,5 +1,9 @@
 import Flex from "../common/Flex";
 import Container from "../common/Container";
+import topOne from "../../assets/topOne.png";
+import topTwo from "../../assets/topTwo.png";
+import topThr from "../../assets/topThr.png";
+import topFor from "../../assets/topFor.png";
 
 const Top = () => {
   return (
@@ -22,28 +26,28 @@ const Top = () => {
           </div>
           <Flex className="flex-wrap lg:gap-10 gap-5 justify-center">
             <div className="py-10 px-[72px] rounded-[15px] bg-[#7AE0B9] shadow-newMade text-white text-center font-semibold">
-              <img src="/src/assets/topOne.png" alt="" className="mx-auto" />
+              <img src={topOne} alt="" className="mx-auto" />
               <p className="lg:text-xl text-base leading-[30px] pt-4 pb-1">
                 Project Done
               </p>
               <h6 className="text-[30px]">1200+</h6>
             </div>
             <div className="py-10 px-[72px] rounded-[15px] bg-white shadow-newMade text-center font-semibold">
-              <img src="/src/assets/topTwo.png" alt="" className="mx-auto" />
+              <img src={topTwo} alt="" className="mx-auto" />
               <p className="lg:text-xl text-base leading-[30px] pt-4 pb-1">
                 Running Work
               </p>
               <h6 className="text-[30px]">120+</h6>
             </div>
             <div className="py-10 px-[72px] rounded-[15px] bg-white shadow-newMade text-center font-semibold">
-              <img src="/src/assets/topThr.png" alt="" className="mx-auto" />
+              <img src={topThr} alt="" className="mx-auto" />
               <p className="lg:text-xl text-base leading-[30px] pt-4 pb-1">
                 Happy Clients
               </p>
               <h6 className="text-[30px]">500+</h6>
             </div>
             <div className="py-10 px-[72px] rounded-[15px] bg-white shadow-newMade text-center font-semibold">
-              <img src="/src/assets/topFor.png" alt="" className="mx-auto" />
+              <img src={topFor} alt="" className="mx-auto" />
               <p className="lg:text-xl text-base leading-[30px] pt-4 pb-1">
                 Achievement
               </p>

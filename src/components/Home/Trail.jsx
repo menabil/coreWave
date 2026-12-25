@@ -1,6 +1,6 @@
 import Container from "../common/Container";
 import Images from "../common/Images";
-import tOne from "/src/assets/trail.png";
+import tOne from "../../assets/trail.png";
 
 const Trail = () => {
   return (
